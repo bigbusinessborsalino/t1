@@ -1,0 +1,7 @@
+pyrofork==2.3.29
+TgCrypto
+aiohttp>=3.9.0
+beautifulsoup4>=4.12.0
+cloudscraper>=1.2.71
+requests>=2.31.0
+lxml
